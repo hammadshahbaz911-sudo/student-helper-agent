@@ -6,6 +6,10 @@ An AI-powered Student Helper Agent built using **LangChain, Groq, and Streamlit*
 
 Student Helper Agent is designed to assist students with their study-related tasks through an interactive AI-powered chat interface.
 
+## Live Demo
+
+[Open student-helper-agent](https://student-apper-agent-afwkywwikepnrvfshukq8x.streamlit.app/)
+
 ## Features
 
 - Course Schedule: Get class timings for different courses.
